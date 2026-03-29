@@ -1,0 +1,8 @@
+{
+    "urdf_path": {
+        "shadowhand": "/data/yxz/MASH-HOI/DGAProcess/DexGrasp-Anything/assets/urdf/sr_grasp_description/urdf/shadowhand.urdf"
+    },
+    "meshes_path": {
+        "shadowhand": "/data/yxz/MASH-HOI/DGAProcess/DexGrasp-Anything/assets/urdf/sr_grasp_description/meshes"
+    }
+}
